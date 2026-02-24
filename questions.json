@@ -1,0 +1,266 @@
+{
+  "heading": "GSG4Math_Angles and Types Of Angles",
+  "topics": [
+    {
+      "heading": "Angles and Types Of Angles",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      " Look at the angle shown.<br>What type of angle is this?"
+    ],
+    "options": [
+      { "text": " Acute angle" },
+      { "text": " Right angle" },
+      { "text": " Obtuse angle" },
+      { "text": " Complete angle" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/23.png"
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      " Look at the angle shown.<br>What type of angle is this?"
+    ],
+    "options": [
+      { "text": " Acute angle" },
+      { "text": " Right angle" },
+      { "text": " Obtuse angle" },
+      { "text": " Straight angle" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/24.png"
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      " Look at the angle shown.<br>What type of angle is this?"
+    ],
+    "options": [
+      { "text": " Acute angle" },
+      { "text": " Right angle" },
+      { "text": " Obtuse angle" },
+      { "text": " Reflex angle" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/25.png"
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      " Look at the angle shown.<br>When you compare this angle with the corner of a square, what can you say?"
+    ],
+    "options": [
+      { "text": " Smaller than a right angle" },
+      { "text": " Equal to a right angle" },
+      { "text": " Greater than a right angle" },
+      { "text": " It cannot be decided" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/26.png"
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      " Look at the angle shown.<br>Compared with a right angle, this angle is:"
+    ],
+    "options": [
+      { "text": " Smaller than a right angle" },
+      { "text": " Equal to a right angle" },
+      { "text": " Greater than a right angle" },
+      { "text": " A complete angle" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/27.png"
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      " Which statement is FALSE?"
+    ],
+    "options": [
+      { "text": " A straight angle looks like a straight line." },
+      { "text": " An obtuse angle is bigger than a right angle." },
+      { "text": " A reflex angle is smaller than a straight angle." },
+      { "text": " A right angle looks like the corner of a square." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      " Which statement is FALSE?"
+    ],
+    "options": [
+      { "text": " An acute angle opens less than a right angle." },
+      { "text": " A straight angle is bigger than a complete angle." },
+      { "text": " A complete angle goes all the way around." },
+      { "text": " A right angle is smaller than a straight angle." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      " Which statement is FALSE?"
+    ],
+    "options": [
+      { "text": " A reflex angle opens more than a straight angle." },
+      { "text": " An obtuse angle opens more than a right angle." },
+      { "text": " A right angle is half of a straight angle." },
+      { "text": " An acute angle opens more than a right angle." }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      " This angle opens more than an acute angle but less than a straight line."
+    ],
+    "options": [
+      { "text": " Acute angle" },
+      { "text": " Right angle" },
+      { "text": " Straight angle" },
+      { "text": " Reflex angle" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      " Which angle is being described?<br>This angle looks like one flat straight line."
+    ],
+    "options": [
+      { "text": " Acute angle" },
+      { "text": " Right angle" },
+      { "text": " Straight angle" },
+      { "text": " Complete angle" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      " Which angle is being described?<br>This angle is larger than a straight angle, but smaller than a complete angle."
+    ],
+    "options": [
+      { "text": " Right angle" },
+      { "text": " Straight angle" },
+      { "text": " Reflex angle" },
+      { "text": " Complete angle" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      " Four angles are shown and labelled A, B, C, and D.<br>Arrange the angles from the largest angle to the smallest angle."
+    ],
+    "options": [
+      { "text": " D > B > C > A" },
+      { "text": " B > D > C > A" },
+      { "text": " D > C > B > A" },
+      { "text": " C > B > D > A" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/28.png"
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      " Four angles are shown and labelled P, Q, R, and S.<br>Arrange the angles from the largest angle to the smallest angle."
+    ],
+    "options": [
+      { "text": " Q > S > R > P" },
+      { "text": " S > Q > R > P" },
+      { "text": " S > R > Q > P" },
+      { "text": " Q > R > S > P" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/29.png"
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Which angle is the odd one out?"
+    ],
+    "options": [
+      { "image": "./assests/images/option/30.png" },
+      { "image": "./assests/images/option/31.png" },
+      { "image": "./assests/images/option/32.png" },
+      { "image": "./assests/images/option/33.png" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "Which angle is the odd one out?"
+    ],
+    "options": [
+      { "image": "./assests/images/option/34.png" },
+      { "image": "./assests/images/option/35.png" },
+      { "image": "./assests/images/option/36.png" },
+      { "image": "./assests/images/option/37.png" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      " Count the number of right angles in the following figure and fill the blank boxes.<br><img width='40%' src='./assests/images/question/32.png'> = ______"
+    ],
+    "input": [""],
+    "answer": ["2"]
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      " Count the number of right angles in the following figure and fill the blank boxes.<br><img width='40%' src='./assests/images/question/34.png'> = ______"
+    ],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      " Count the number of right angles in the following figure and fill the blank boxes.<br><img width='40%' src='./assests/images/question/36.png'> ______"
+    ],
+    "input": [""],
+    "answer": ["6"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      " A drawing of a hut is shown.<br>Some corners of hut are marked P, Q, R, and S.<br>Which marked corner shows an angle that is larger than a right angle?"
+    ],
+    "options": [
+      { "text": " Corner P" },
+      { "text": " Corner Q" },
+      { "text": " Corner R" },
+      { "text": " Corner S" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/38.png"
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      " Four clocks are shown.<br>The angle between the two hands is marked on each clock as P, Q, R, and S.<br>Which marked angle is smaller than a right angle?"
+    ],
+    "options": [
+      { "text": " Angle P" },
+      { "text": " Angle Q" },
+      { "text": " Angle R" },
+      { "text": " Angle S" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/39.png"
+  }
+]
+
+
+    }
+  ]
+}
